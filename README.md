@@ -4,11 +4,13 @@
 
 [LinkedIn](https://www.linkedin.com/in/dmytriy-urvanov/) · [Telegram](https://t.me/DmitriyUrvanov)
 
-## Проекты на GitHub
+## Над чем работал
 
-- [Angular Todo](https://github.com/Devmidorka/angular-todo) — список задач на Angular. Компоненты используют общий сервис для создания задач, редактирования описаний и смены статуса.
-- [RxJS Intensive](https://github.com/Devmidorka/rxjs-learnjs-180323) — репозиторий с заданиями интенсива по RxJS. Среди них живой поиск, drag-and-drop и кэширование запросов.
-- [React Pizza](https://github.com/Devmidorka/react-pizza) — каталог пицц на React и TypeScript. Загрузка данных через Redux Toolkit, обработка ошибок и плейсхолдеры на время загрузки.
+<p>
+  <a href="https://vk.company.ru/ru/"><img src="vk.svg" alt="VK" width="112" height="52"></a>
+  <a href="https://www.yclients.ru/"><img src="yclients.svg" alt="YCLIENTS" width="112" height="52"></a>
+  <a href="https://timetta.com/"><img src="timetta.svg" alt="Timetta" width="112" height="52"></a>
+</p>
 
 ## Выступление на конференции «ИМПУЛЬС Т1»
 
